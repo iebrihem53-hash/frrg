@@ -1,0 +1,35 @@
+# ─── Secrets — NEVER commit these ─────────────────────────────
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Optional Kurdish word list (remove this line if you WANT it public)
+lexicon.txt
+
+# ─── Job data / checkpoints (per-user, can be huge) ───────────
+jobs/
+*.results.jsonl
+*.src.srt
+*.meta.json
+
+# ─── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# ─── Node / frontend ──────────────────────────────────────────
+node_modules/
+dist/
+build/
+.cache/
+
+# ─── OS / editor noise ────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
